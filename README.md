@@ -35,7 +35,7 @@ uvicorn main:app --reload
 
 ## Deployment on Render
 
-Render can deploy this app in with the following settings.
+Render can deploy this app with the following settings.
 
 ### Recommended Render settings
 
